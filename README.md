@@ -2,12 +2,13 @@
 
 <img width="210" src="assets/yei-studios-logo.png" alt="Yei Studios Logo" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:005DFF,100:00A8FF&height=210&section=header&text=Yei%20Studios&fontSize=72&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Developer:%20YeiDeV%20%C2%B7%20FiveM%20Creator&descSize=17&descAlignY=58" alt="Yei Studios" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:005DFF,100:00A8FF&height=210&section=header&text=Yei%20Studios&fontSize=72&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Official%20GitHub%20Profile%20%C2%B7%20Made%20by%20YeiDeV&descSize=17&descAlignY=58" alt="Yei Studios" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=00A8FF&center=true&vCenter=true&width=720&height=50&lines=Yei+Studios+Official;Developer:+YeiDeV;Modern+FiveM+Scripts;QBox+%C2%B7+ESX+%C2%B7+QBCore;Clean+UI+%C2%B7+Performance+%C2%B7+Professional+Systems" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=00A8FF&center=true&vCenter=true&width=720&height=50&lines=Official+Yei+Studios+Profile;Built+by+YeiDeV;FiveM+Systems+%C2%B7+UI+Design;QBox+%C2%B7+ESX+%C2%B7+QBCore;Clean+Code+%C2%B7+Modern+Performance" alt="typing" />
 
 <p>
   <img src="https://img.shields.io/badge/Yei_Studios-020617?style=flat-square&logo=starship&logoColor=00A8FF" alt="Yei Studios"/>
+  <img src="https://img.shields.io/badge/Official-Profile-020617?style=flat-square&logo=github&logoColor=FFFFFF" alt="Official profile"/>
   <img src="https://img.shields.io/badge/Developer-YeiDeV-020617?style=flat-square&logo=visualstudio&logoColor=E5E7EB" alt="Developer YeiDeV"/>
   <img src="https://img.shields.io/badge/FiveM-020617?style=flat-square&logo=fivem&logoColor=00A8FF" alt="FiveM"/>
   <img src="https://img.shields.io/badge/QBox_ESX_QBCore-020617?style=flat-square&logo=lua&logoColor=FFFFFF" alt="Frameworks"/>
@@ -17,35 +18,36 @@
 
 <br/>
 
-### &nbsp;`~` whoami
+### &nbsp;`~` overview
+
+Yei Studios is a professional FiveM development brand focused on modern interfaces, clean architecture, and optimized gameplay systems. Every project is developed under the Yei Studios identity with credit and direction from YeiDeV.
 
 ```ts
 const yeiStudios = {
-  name:      "Yei Studios",
-  developer: "YeiDeV",
-  role:      ["FiveM Developer", "UI Creator", "Script Builder"],
+  brand:     "Yei Studios",
+  creator:   "YeiDeV",
+  focus:     ["FiveM Development", "UI Design", "System Architecture", "Performance Optimization"],
   stack:     ["Lua", "JavaScript", "TypeScript", "HTML", "CSS", "SQL"],
-  focus:     "modern UI · clean systems · optimized performance",
-  current:   "premium multi-framework FiveM resources by Yei Studios",
-  motto:     "professional systems, clean code, and powerful design",
+  mission:   "build premium, clean, and modern server experiences",
+  identity:  "Official by Yei Studios · Made by YeiDeV",
 };
 ```
 
 <br/>
 
-### &nbsp;`~` brand colors
+### &nbsp;`~` visual identity
 
-| Color | Hex | Uso |
+| Color | Hex | Purpose |
 |---|---:|---|
-| Electric Blue | `#00A8FF` | Color principal, bordes, glow y botones |
-| Deep Blue | `#005DFF` | Gradientes, headers y efectos |
-| Silver | `#E5E7EB` | Texto premium, detalles metálicos |
-| White | `#FFFFFF` | Texto principal |
-| Dark Navy | `#020617` | Fondo oscuro profesional |
+| Electric Blue | `#00A8FF` | Main accent, glow, borders, interactive UI |
+| Deep Blue | `#005DFF` | Gradient, headers, premium highlights |
+| Silver | `#E5E7EB` | Clean secondary text and premium details |
+| White | `#FFFFFF` | Primary typography |
+| Dark Navy | `#020617` | Professional dark background |
 
 <br/>
 
-### &nbsp;`~` tech
+### &nbsp;`~` core stack
 
 <p>
   <img src="https://img.shields.io/badge/Lua-020617?style=flat-square&logo=lua&logoColor=00A8FF" />
@@ -69,46 +71,29 @@ const yeiStudios = {
 
 <br/>
 
-### &nbsp;`~` products
+### &nbsp;`~` focus
 
-<sub>Multi-framework resources by <b>Yei Studios</b> &mdash; <b>QBox · ESX · QBCore</b> &nbsp;·&nbsp; Developer: <b>YeiDeV</b></sub>
+<sub>Premium <b>Yei Studios</b> systems built for <b>QBox · ESX · QBCore</b> with a sharper, cleaner, more professional identity.</sub>
 
-<table>
-  <tr>
-    <td valign="top" width="50%">
-
-- <b>Yei Police &amp; EMS</b> &mdash; MDT, dispatch, tactical radio &amp; medical systems
-- <b>Yei Garages</b> &mdash; keys, car wipe, impound &amp; vehicle management
-- <b>Yei Banking</b> &mdash; accounts, cards, loans, savings &amp; payroll
-- <b>Yei Medical</b> &mdash; injuries, hospital systems &amp; death logic
-- <b>Yei License / ID</b> &mdash; visual ID card creator &amp; live preview
-- <b>Yei Emote Menu</b> &mdash; emotes, photo mode &amp; roleplay animations
-
-  </td>
-  <td valign="top" width="50%">
-
-- <b>Yei Anuncios</b> &mdash; job announcements, templates &amp; live editor
-- <b>Yei PvP</b> &mdash; arena duels, betting &amp; leaderboard
-- <b>Yei Gym</b> &mdash; skills, stats, supplements &amp; boosters
-- <b>Yei Community Service</b> &mdash; admin jail, tasks &amp; staff panel
-- <b>Yei Safe Zone Creator</b> &mdash; visual polygon zone creator
-- <b>Yei Bridge</b> &mdash; shared multi-framework core for Yei resources
-
-  </td>
-  </tr>
-</table>
+- <b>Modern UI</b> with better readability and a stronger premium feel
+- <b>Professional scripts</b> designed for serious FiveM communities
+- <b>Optimized performance</b> with clean logic and scalable systems
+- <b>Strong brand identity</b> built under Yei Studios and led by YeiDeV
 
 <br/>
 
-### &nbsp;`~` Yei Studios standard header
+### &nbsp;`~` official credit
+
+> Official profile of <b>Yei Studios</b>.<br>
+> Created, designed, and maintained by <b>YeiDeV</b>.
 
 ```lua
 --[[
     Yei Studios
-    Developer: YeiDeV
-    Resource: Yei Studios FiveM System
+    Official GitHub profile
+    Made by: YeiDeV
     Frameworks: QBox / ESX / QBCore
-    Colors: #00A8FF, #005DFF, #E5E7EB, #FFFFFF, #020617
+    Brand colors: #00A8FF, #005DFF, #E5E7EB, #FFFFFF, #020617
 ]]
 ```
 
@@ -139,5 +124,5 @@ const yeiStudios = {
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00A8FF,50:005DFF,100:020617&height=120&section=footer" alt="footer" />
 
 <div align="center">
-  <samp><sub>Yei Studios — Developer: YeiDeV</sub></samp>
+  <samp><sub>Official by Yei Studios · Made by YeiDeV</sub></samp>
 </div>
